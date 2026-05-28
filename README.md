@@ -1,0 +1,1 @@
+# Simple Strapi Project to display a bug 
